@@ -17,7 +17,7 @@ This works very well for very large files where shell or python code is too slow
 
 ./line_count
 
-It will prompt the user for the file they wish to count.
+It will prompt the user for the file they wish to count. You can use the cxsmiles files in the data folder
 
 ## 2. **linecount5_cluster.sh**
 
@@ -29,6 +29,8 @@ To run:
 ./linecount5_cluster.sh
 
 If the input files are test.cxsmiles and test2.cxsmiles the script will output test_count and test2_count files with .txt .out and .err outputs.
+
+You can use the cxsmiles files in the data folder
 
 ## 3. **countmolsSDF.cpp**
 
@@ -48,7 +50,7 @@ Then you can run the script
 
 ./countmolsSDF
 
-It will prompt for input file
+It will prompt for input file. You can use the sdf file in the data folder
 
 Then it will print out the number of $$$$ tokens in the file.
 
@@ -69,5 +71,8 @@ Then you can run the script
 ./cplus_split_SDF
 
 It will prompt for input file
+
+You can use the sdf file in the data folder.
+
 Then it will prompt for the number of molecules per file.
 
