@@ -52,7 +52,7 @@ It will prompt for input file
 
 Then it will print out the number of $$$$ tokens in the file.
 
-4. **cplus_split_SDF.cpp**
+## 4. **cplus_split_SDF.cpp**
 
 This C++ program reads an input SD file and splits the file into a user determined number of smaller files.
 Much faster than shell or python code for large files.
