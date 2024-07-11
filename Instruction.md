@@ -29,3 +29,45 @@ To run:
 ./linecount5_cluster.sh
 
 If the input files are test.cxsmiles and test2.cxsmiles the script will output test_count and test2_count files with .txt .out and .err outputs.
+
+## 3. **countmolsSDF.cpp**
+
+This C++ program reads an input SD file and counts the number of $$$$ tokens in the file
+
+Gives a close approximation of the number of cpds in the SD file.
+
+Much faster than shell or python code for large files.
+
+To run:
+
+First you need to compile the code with special flags with updated filesystem settings:
+
+g++ -o countmolsSDF countmolsSDF.cpp
+
+Then you can run the script
+
+./countmolsSDF
+
+It will prompt for input file
+
+Then it will print out the number of $$$$ tokens in the file
+
+**4. cplus_split_SDF.cpp**
+
+This C++ program reads an input SD file and splits the file into a user determined number of smaller files.
+Much faster than shell or python code for large files.
+
+To run:
+
+First you need to compile the code with special flags with updated filesystem settings:
+
+g++ -std=c++17 -o cplus_split_SDF cplus_split_SDF.cpp -lstdc++fs
+
+
+Then you can run the script
+
+./cplus_split_SDF
+
+It will prompt for input file
+Then it will prompt for the number of molecules per file.
+
